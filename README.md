@@ -22,7 +22,7 @@ A React application that allows users to search for recipes, filter meals by cat
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/chahirahira52-sys/Recipe-Finder.git
 cd recipe-finder
 npm install
 npm run dev
